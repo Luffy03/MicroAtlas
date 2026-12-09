@@ -1,6 +1,6 @@
 # H&E nuclear profiling
 
-This guide covers the NucSeg benchmark and TCGA histology analysis in Figure 5. Commands below start from the repository root. The core scripts were developed with Cellpose 4.0.8. Install a PyTorch build for your CUDA version and the [OpenSlide system library](https://openslide.org/download/) before running whole-slide inference.
+This guide covers the NucSeg benchmark and TCGA histology analysis. Commands below start from the repository root. The core scripts were developed with Cellpose 4.0.8. Install a PyTorch build for your CUDA version and the [OpenSlide system library](https://openslide.org/download/) before running whole-slide inference.
 
 ```sh
 python -m pip install 'cellpose==4.0.8' scipy pandas tifffile fastremap tqdm opencv-python-headless openslide-python

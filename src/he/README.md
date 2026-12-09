@@ -47,5 +47,3 @@ python src/he/code/immune_concordance.py --fractions /path/to/fractions.csv \
   --expression /path/to/TCGA_transcriptomics.csv --mcp /path/to/mcp_scores.csv \
   --out immune_concordance.csv
 ```
-
-The [reference correlation table](reference/immune_concordance.csv) was recomputed from the archived cohort score tables and contains the 15 Figure 5e correlations.

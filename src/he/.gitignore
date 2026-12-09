@@ -1,0 +1,7 @@
+/external/
+/result/
+/data/*
+!/data/nucseg_typed/
+/data/nucseg_typed/*
+!/data/nucseg_typed/cv5_folds.csv
+__pycache__/

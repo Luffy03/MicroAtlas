@@ -425,6 +425,11 @@ Output per model saved under `src/phenotyping/eval_results/{model_name}/`:
 | Cluster | `clustering_results.txt`, `clustering_results.xlsx` |
 
 
+### H&E nuclear profiling
+
+See the [H&E reproducibility guide](src/he/README.md) for NucSeg five-fold evaluation,
+PanNuke fine-tuning, TCGA whole-slide inference, and RNA immune-program concordance (Figure 5).
+
 ## Acknowledgement <a name="Acknowledgment"></a>
 
 Our dataset is collected from the [**OpenMicroscopy platform**](https://idr.openmicroscopy.org/).

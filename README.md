@@ -353,20 +353,6 @@ python src/morphology_profiling/biomarker/unsupervised.py --models microatlas
 ```
 
 
-### Counting evaluation
-
-Cell counting evaluation uses three [BBBC](https://bbbc.broadinstitute.org/) datasets (BBBC001, BBBC039, BBBC041). Dataset zip files are included under `src/counting/BBBC/`:
-
-```bash
-cd src/counting
-
-# Batch-run all five models on BBBC001 and BBBC041
-python batch_counting.py
-# Or run a single model or dataset
-python batch_counting.py --datasets BBBC001 --models microatlas
-# Available models: cellpose4, cellpose3, microatlas, microsam, cellsam
-```
-
 ### Multiplexed imaging cell phenotyping
 
 Cell phenotyping evaluation uses the public **TNBC-MIBI dataset** [Keren et al., 2018](https://www.cell.com/cell/fulltext/S0092-8674(18)31457-2). The evaluation consists of three phases: **(1) Segmentation & AP Assessment** — generating composite RGB images from raw marker TIFs, running model inference; **(2) Expression Extraction & Comparison** — extracting per-cell mean intensity via regionprops, arcsinh transforming, per-patient z-score normalizing, and matching predicted to GT cells via IoU>0.5 for per-marker comparison; **(3) FlowSOM Hierarchical Clustering** — performing three-level immune phenotyping (immune vs non-immune, non-immune subtypes, immune subtypes) and evaluating via Hungarian-matched accuracy.
@@ -428,7 +414,7 @@ Output per model saved under `src/phenotyping/eval_results/{model_name}/`:
 ### H&E nuclear profiling
 
 See the [H&E reproducibility guide](src/he/README.md) for NucSeg five-fold evaluation,
-PanNuke fine-tuning, TCGA whole-slide inference, and RNA immune-program concordance (Figure 5).
+PanNuke fine-tuning, TCGA whole-slide inference, and RNA immune-program concordance.
 
 ## Acknowledgement <a name="Acknowledgment"></a>
 

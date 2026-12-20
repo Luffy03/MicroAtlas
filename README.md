@@ -421,6 +421,17 @@ PanNuke fine-tuning, TCGA whole-slide inference, and RNA immune-program concorda
 Our dataset is collected from the [**OpenMicroscopy platform**](https://idr.openmicroscopy.org/).
 Our model is developed on the prestigious [**Cellpose**](https://github.com/MouseLand/cellpose). We highly appreciate their great efforts. 
 
+## Citation ✏️ 📄
+If you find this repo useful for your research, please consider citing the paper as follows:
+```
+@article{wu2026generalizable,
+  title={A Generalizable Cell Segmentation Foundation Model Enables Cell-resolved Profiling across Microscopy Modalities},
+  author={Wu, Linshan and Jin, Cheng and Wang, Yihui and Hou, Junlin and Zeng, Qian and Chen, Zhixuan and Yang, Shu and Zhuang, Jiaxin and Chen, Yingcong and Wang, Xi and others},
+  journal={arXiv preprint arXiv:2612.19181},
+  year={2026}
+}
+```
+
 
 
 

@@ -1,6 +1,7 @@
 <div align="center">
 <h1>A Generalizable Cell Segmentation Foundation Model Enables Cell-resolved Profiling across Microscopy Modalities</h1>
 
+<a href="https://arxiv.org/abs/2612.19181"><img src='https://img.shields.io/badge/arXiv-Preprint-red' alt='Paper PDF'></a>
 <a href='https://huggingface.co/datasets/MicroAtlas/MicroAtlas-2B'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-green' alt='Dataset'></a> <a href='https://huggingface.co/spaces/MicroAtlas/microatlas'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo-blue' alt='Demo'></a>
 </div>
 
